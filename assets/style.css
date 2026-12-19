@@ -50,7 +50,6 @@ section{padding:96px 20px}
 @media(min-width:640px){.sheet{padding:48px 40px}}
 @media(min-width:768px){.sheet{padding:64px 56px}}
 @media(min-width:1024px){.sheet{max-width:none}}
-@media(max-width:767px){.framed{padding:14px 10px}.framed::before{background-size:cover;background-position:center}.sheet{padding:36px 18px}}
 .sheet h2{color:var(--turquoise);font-size:clamp(2.25rem,8vw,4.25rem)}
 .cols{display:grid;gap:40px;margin-top:40px}
 @media(min-width:768px){.cols{grid-template-columns:1fr 1fr;column-gap:56px}}
@@ -194,3 +193,19 @@ footer small{display:block;margin-top:24px;font-size:12px;color:rgba(26,26,26,.6
 .pill.inv{background:var(--blanc);color:var(--rouge);padding:12px 24px;font-size:15px;margin-top:4px}
 .c-part.closed{background:var(--encre)}
 .remind{font-size:14px;font-weight:700;color:var(--rouge)}
+/* largeur unique des sections : même gabarit sur mobile, tablette, desktop */
+:root{--g:16px;--w:64rem}
+@media(min-width:640px){:root{--g:24px}}
+@media(min-width:1024px){:root{--g:40px}}
+section{padding-inline:var(--g)}
+.wrap{max-width:var(--w)}
+.hero{padding-inline:var(--g)}
+.counts{max-width:var(--w)}
+.top .in{max-width:calc(var(--w) + 2*var(--g));padding:0 var(--g)}
+.framed{padding:calc(var(--g) * 1.5) var(--g)}
+.framed::before{background-size:cover;background-position:center}
+.sheet,.notice{max-width:var(--w)}
+@media(min-width:1024px){.sheet{max-width:var(--w)}}
+.sheet{padding:36px 18px}
+@media(min-width:640px){.sheet{padding:48px 32px}}
+@media(min-width:768px){.sheet{padding:64px 48px}}
