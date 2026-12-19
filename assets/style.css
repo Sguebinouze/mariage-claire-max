@@ -229,3 +229,5 @@ section .wrap>h2.big{text-align:center}
 .msg{text-align:center}
 .pick .ghost{font-size:14px;white-space:nowrap;padding:0 8px}
 h1,h2,h3,.display,.drop p,.lead,.intro .txt{text-wrap:balance}
+.step,.engage .box{text-align:center}
+.tips{max-width:40rem;margin-inline:auto}
