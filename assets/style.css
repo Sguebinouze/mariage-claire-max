@@ -209,3 +209,21 @@ section{padding-inline:var(--g)}
 .sheet{padding:36px 18px}
 @media(min-width:640px){.sheet{padding:48px 32px}}
 @media(min-width:768px){.sheet{padding:64px 48px}}
+/* mise en page nette : titres centrés, rythme régulier */
+section .wrap>h2.big{text-align:center}
+.lead{margin:32px auto 0;text-align:center}
+.sheet>#form-wrap>h2,.sheet>#form-wrap>.hint{text-align:center}
+.blk h3{margin-bottom:4px}
+.drop{margin-top:16px;padding:28px 16px}
+.drop .display{line-height:.95}
+.drop p{max-width:30rem;margin-inline:auto}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:26rem;margin:20px auto 0}
+.pick label{display:block}
+.pick label:first-child{grid-column:1/-1}
+.pick .pill,.pick .ghost{width:100%;min-height:52px}
+.pick .ghost{justify-content:center;border:2px solid var(--encre);border-radius:999px;background:var(--blanc);font-size:15px;font-weight:700;padding:0 12px;text-align:center}
+.files:empty,.total:empty,.remind:empty,.msg:empty{display:none}
+.consent{margin-top:32px;padding:16px;border:2px solid rgba(26,26,26,.15);background:var(--rose);line-height:1.5}
+.actions{flex-direction:column;align-items:center;text-align:center;margin-top:28px;gap:14px}
+.actions .pill{width:100%;max-width:26rem}
+.msg{text-align:center}
