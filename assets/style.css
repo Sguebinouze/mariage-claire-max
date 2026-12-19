@@ -50,6 +50,7 @@ section{padding:96px 20px}
 @media(min-width:640px){.sheet{padding:48px 40px}}
 @media(min-width:768px){.sheet{padding:64px 56px}}
 @media(min-width:1024px){.sheet{max-width:none}}
+@media(max-width:767px){.framed{padding:14px 10px}.framed::before{background-size:cover;background-position:center}.sheet{padding:36px 18px}}
 .sheet h2{color:var(--turquoise);font-size:clamp(2.25rem,8vw,4.25rem)}
 .cols{display:grid;gap:40px;margin-top:40px}
 @media(min-width:768px){.cols{grid-template-columns:1fr 1fr;column-gap:56px}}
