@@ -231,3 +231,17 @@ section .wrap>h2.big{text-align:center}
 h1,h2,h3,.display,.drop p,.lead,.intro .txt{text-wrap:balance}
 .step,.engage .box{text-align:center}
 .tips{max-width:40rem;margin-inline:auto}
+/* desktop / tablette : moins de hauteur, moins de scroll */
+@media(min-width:768px){
+ section{padding-block:72px}
+ .hero{min-height:0;padding-block:40px 56px;gap:24px}
+ .hero img{max-height:46svh}
+ .big{font-size:clamp(3rem,7vw,5.5rem)}
+ .steps,.engage{margin-top:32px}
+ .lead{margin-top:24px}
+ .picto{margin-top:32px}
+ .framed{padding-block:48px}
+ .sheet{padding-block:48px}
+ .cols{margin-top:28px}
+ footer{padding-block:48px}
+}
