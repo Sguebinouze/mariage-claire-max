@@ -227,3 +227,5 @@ section .wrap>h2.big{text-align:center}
 .actions{flex-direction:column;align-items:center;text-align:center;margin-top:28px;gap:14px}
 .actions .pill{width:100%;max-width:26rem}
 .msg{text-align:center}
+.pick .ghost{font-size:14px;white-space:nowrap;padding:0 8px}
+h1,h2,h3,.display,.drop p,.lead,.intro .txt{text-wrap:balance}
